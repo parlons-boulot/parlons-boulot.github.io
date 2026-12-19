@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="content-security-policy" content="default-src 'self'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'"><meta name="referrer" content="same-origin"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#55215f">
+<title>Publier une offre | Parlons Boulot</title><meta name="description" content="Employeurs : publiez gratuitement une offre d’emploi pour les francophones d’Ottawa et de Gatineau. Chaque annonce est vérifiée avant sa mise en ligne."><link rel="canonical" href="https://parlons-boulot.github.io/publier"><meta property="og:title" content="Publier une offre | Parlons Boulot"><meta property="og:description" content="Employeurs : publiez gratuitement une offre d’emploi pour les francophones d’Ottawa et de Gatineau. Chaque annonce est vérifiée avant sa mise en ligne."><meta property="og:url" content="https://parlons-boulot.github.io/publier"><meta property="og:site_name" content="Parlons Boulot"><meta property="og:type" content="website"><meta property="og:locale" content="fr_CA"><link rel="stylesheet" href="/style.css?v=848d9c77"><script src="/menus.js?v=848d9c77" defer></script><script type="module" src="/formulaires.js?v=848d9c77"></script></head>
+<body><a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete"><div class="cadre"><a class="logo" href="/">Parlons Boulot</a>
+<nav aria-label="Principale"><a href="/parcourir">Parcourir</a><a href="/a-propos" class="large">À propos</a><a href="/publier">Publier<span class="large"> une offre</span></a></nav></div></header>
+<main id="contenu"><div class="cadre etroit"><h1>Publier une offre</h1>
+<p class="chapo">C’est gratuit. Nous vérifions chaque annonce avant de la mettre en ligne.</p>
+<p id="etat" role="status" tabindex="-1" hidden></p><noscript><p class="alerte">Activez JavaScript pour envoyer ce formulaire.</p></noscript>
+<form id="annonce" class="panneau" method="post" action="https://api.web3forms.com/submit" data-merci="Merci, votre annonce est reçue. Elle sera mise en ligne après vérification. Nous vous écrirons si une information manque.">
+<input type="hidden" name="access_key" value="d4a9e4a9-dc87-46c3-891f-7e6c36d4d740"><input type="hidden" name="from_name" value="Parlons Boulot"><input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" hidden>
+<fieldset><legend>Le poste</legend>
+<div class="champ"><label for="titre">Titre du poste</label>
+  <input id="titre" name="titre" maxlength="120" minlength="3" required>
+  </div>
+<div class="duo"><div class="champ"><label for="ville">Ville ou secteur</label>
+  <select id="ville" name="ville" required><option value="">Choisir</option><option>Ottawa</option><option>Barrhaven</option><option>Carlsbad Springs</option><option>Carp</option><option>Cumberland</option><option>Dunrobin</option><option>Gloucester</option><option>Greely</option><option>Kanata</option><option>Kars</option><option>Kinburn</option><option>Manotick</option><option>Metcalfe</option><option>Munster</option><option>Navan</option><option>Nepean</option><option>North Gower</option><option>Orléans</option><option>Osgoode</option><option>Richmond</option><option>Rockcliffe</option><option>Stittsville</option><option>Vanier</option><option>Vars</option><option>Woodlawn</option><option>Gatineau</option></select>
+  </div><div class="champ"><label for="langue">Langue de travail</label>
+  <select id="langue" name="langue" required><option value="">Choisir</option><option>Français</option><option>Bilingue</option><option>Débutant, français non exigé</option></select>
+  </div></div>
+<div class="duo"><div class="champ"><label for="contrat">Type de contrat</label>
+  <select id="contrat" name="contrat" required><option value="">Choisir</option><option>Permanent</option><option>Temporaire</option><option>Contractuel</option><option>Saisonnier</option><option>Étudiant ou stage</option></select>
+  </div><div class="champ"><label for="horaire">Horaire</label>
+  <select id="horaire" name="horaire" required><option value="">Choisir</option><option>Temps plein</option><option>Temps partiel</option><option>Selon les besoins</option></select>
+  </div></div>
+<div class="duo"><div class="champ"><label for="teletravail">Lieu de travail</label>
+  <select id="teletravail" name="teletravail" required><option value="">Choisir</option><option>Sur place</option><option>Hybride</option><option>À distance</option></select>
+  </div><div class="champ"><label for="limite">Date limite (facultatif, 20 jours au plus)</label>
+  <input id="limite" name="limite" type="date">
+  </div></div>
+<div class="champ"><label for="salaire">Salaire</label>
+  <p class="aide" id="salaire-aide">Par exemple 22 $ à 25 $ de l’heure.</p><input id="salaire" name="salaire" aria-describedby="salaire-aide" maxlength="80" required>
+  </div>
+<div class="champ"><label for="description">Description du poste</label>
+  <p class="aide" id="description-aide">En français : tâches, profil recherché, conditions. 2 500 caractères au plus.</p><textarea id="description" name="description" aria-describedby="description-aide" rows="9" minlength="80" maxlength="2500" required></textarea>
+  </div>
+<div class="champ"><label for="postuler">Comment postuler</label>
+  <p class="aide" id="postuler-aide">Lien https:// ou courriel. Il sera visible par tous.</p><input id="postuler" name="postuler" aria-describedby="postuler-aide" maxlength="300" required pattern="https://\S+|[^\s@]+@[^\s@]+\.[^\s@]+" title="Une adresse https:// ou un courriel">
+  </div></fieldset>
+<fieldset><legend>L’entreprise</legend>
+<div class="champ"><label for="entreprise">Nom de l’entreprise</label>
+  <input id="entreprise" name="entreprise" maxlength="120" required autocomplete="organization">
+  </div>
+<div class="champ"><label for="adresse">Adresse complète</label>
+  <input id="adresse" name="adresse" maxlength="200" required autocomplete="street-address">
+  </div>
+<div class="duo"><div class="champ"><label for="site">Site web (facultatif)</label>
+  <input id="site" name="site" type="url" maxlength="200" placeholder="https://">
+  </div><div class="champ"><label for="numero">Numéro d’entreprise (facultatif)</label>
+  <input id="numero" name="numero" maxlength="30">
+  </div></div>
+<div class="champ"><label for="raison">Pourquoi recrutez-vous ?</label>
+  <p class="aide" id="raison-aide">Par exemple : remplacement, nouveau poste, saison chargée.</p><textarea id="raison" name="raison" aria-describedby="raison-aide" rows="3" minlength="10" maxlength="600" required></textarea>
+  </div></fieldset>
+<fieldset><legend>La personne à joindre</legend><p class="aide">Ces informations servent à vérifier l’annonce. Elles ne seront pas publiées.</p>
+<div class="duo"><div class="champ"><label for="name">Votre nom</label>
+  <input id="name" name="name" maxlength="100" required autocomplete="name">
+  </div><div class="champ"><label for="fonction">Votre fonction</label>
+  <input id="fonction" name="fonction" maxlength="100" required autocomplete="organization-title">
+  </div></div>
+<div class="duo"><div class="champ"><label for="email">Votre courriel</label>
+  <input id="email" name="email" type="email" maxlength="200" required autocomplete="email">
+  </div><div class="champ"><label for="telephone">Votre téléphone</label>
+  <input id="telephone" name="telephone" type="tel" maxlength="30" required autocomplete="tel">
+  </div></div></fieldset>
+<label class="accord"><input type="checkbox" name="accord" value="Oui" required> <span>Je suis autorisé à publier cette offre. Elle est réelle, et le candidat n’a rien à payer.</span></label>
+<button class="bouton prune">Envoyer pour vérification</button></form></div></main>
+<footer><div class="cadre pied">
+  <div class="marque"><a class="logo" href="/">Parlons Boulot</a><p>L’emploi en français à Ottawa et à Gatineau, pour les francophones et les nouveaux arrivants.</p><p>Gratuit et sans publicité.</p></div>
+  <nav aria-label="Offres d’emploi"><h2>Offres d’emploi</h2><ul><li><a href="/emplois">Emplois à Ottawa</a></li><li><a href="/emplois?ville=Gatineau">Emplois à Gatineau</a></li><li><a href="/parcourir">Parcourir Ottawa</a></li><li><a href="/parcourir-gatineau">Parcourir Gatineau</a></li></ul></nav>
+  <nav aria-label="Le site"><h2>Le site</h2><ul><li><a href="/a-propos">À propos</a></li><li><a href="/a-propos#fausses-offres">Éviter les fausses offres</a></li><li><a href="/publier">Publier une offre</a></li><li><a href="/contact">Nous contacter</a></li><li><a href="/confidentialite">Confidentialité</a></li></ul></nav>
+</div><div class="cadre mentions"><p>© 2026 Parlons Boulot</p><p>Site indépendant, non affilié aux employeurs. Les candidatures se font sur leurs sites.</p></div></footer>
+</body></html>

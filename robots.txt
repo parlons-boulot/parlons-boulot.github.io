@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://parlons-boulot.github.io/sitemap.xml
