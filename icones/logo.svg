@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#55215f"/>
+  <path d="M12 14h40a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H27l-11 9v-9h-4a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6z" fill="#ffb547"/>
+  <text x="32" y="38.5" text-anchor="middle" font-family="Arial Black,Segoe UI,Arial,sans-serif" font-weight="900" font-size="21" fill="#55215f" letter-spacing="-1">PB</text>
+</svg>
